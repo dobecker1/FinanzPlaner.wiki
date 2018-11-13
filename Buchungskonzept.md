@@ -1,6 +1,8 @@
 Im Folgenden wird das Buchungskonzept als Kernfunktionalität beschrieben: 
 
-Es sollen Transaktionen mit einem **Konto Haben** und einem **Konto Soll** durchgeführt werden können, mit der Option auf **Nebenkonto Haben** und **Nebenkonto Soll**. 
+Es sollen Transaktionen mit einem **Konto Haben** und einem **Konto Soll** durchgeführt werden können, mit der Option auf **Nebenkonto Haben** und **Nebenkonto Soll**. Dazu muss eine Konto-Datenstruktur erstellt werden.
+
+Es können Personen angelegt werden, denen Konten zugeordnet werden sollen. Somit können z.B. über Familienmitglieder gefiltert werden und Kostenübersichten individuell gestaltet werden.
 
 # Links zu den dazugehörigen Seiten:
 
