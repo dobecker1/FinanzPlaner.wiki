@@ -22,3 +22,17 @@ Folgende Attribute werden für den Personen-Datensatz benötigt:
 
 
 Beim Buchen werden zwei Konten ausgewählt, eines auf der Soll- und eines auf der Habenseite. Die Personenzuordnung erfolgt automatisch anhand der Konten. In einer Kontenverwaltung können Personen den Konten hinzugefügt werden.
+
+Für das Erstellen eines Buchungssatzes werden folgende Attribute benötigt:
+
+Buchungssatz:
+
+* ID (automatisch generiert)
+* Datum
+* Belegnummer
+* Buchungstext
+* Konto Soll
+* Konto Haben
+* NB Konto Soll
+* NB Konto Haben
+* Betrag
