@@ -12,4 +12,13 @@ Ein Konto soll folgende Attribute besitzen:
 
 Es können Personen angelegt werden, denen Konten zugeordnet werden sollen. Somit können z.B. über Familienmitglieder gefiltert werden und Kostenübersichten individuell gestaltet werden.
 
+Personen repräsentieren beispielsweise Familienmitglieder und können Konten und Nebenkonten zugeordnet werden. Somit ist es möglich, personenbezogene Übersichten zu erstellen.
+
+Folgende Attribute werden für den Personen-Datensatz benötigt:
+
+* ID
+* Vorname
+* Nachname
+
+
 Beim Buchen werden zwei Konten ausgewählt, eines auf der Soll- und eines auf der Habenseite. Die Personenzuordnung erfolgt automatisch anhand der Konten. In einer Kontenverwaltung können Personen den Konten hinzugefügt werden.
