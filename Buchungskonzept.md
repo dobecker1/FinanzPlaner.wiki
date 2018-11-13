@@ -4,7 +4,7 @@ Es sollen Transaktionen mit einem **Konto Haben** und einem **Konto Soll** durch
 
 Es können Personen angelegt werden, denen Konten zugeordnet werden sollen. Somit können z.B. über Familienmitglieder gefiltert werden und Kostenübersichten individuell gestaltet werden.
 
-Beim Buchen werden zwei Konten ausgewählt, eines auf der Soll- und eines auf der Habenseite.
+Beim Buchen werden zwei Konten ausgewählt, eines auf der Soll- und eines auf der Habenseite. Die Personenzuordnung erfolgt automatisch anhand der Konten. In einer Kontenverwaltung können Personen den Konten hinzugefügt werden.
 
 # Links zu den dazugehörigen Seiten:
 
