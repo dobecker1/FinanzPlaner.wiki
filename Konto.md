@@ -1,0 +1,1 @@
+Hier wird beschrieben, welche Informationen ein **Konto** besitzen muss.
