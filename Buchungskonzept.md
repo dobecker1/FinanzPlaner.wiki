@@ -7,3 +7,4 @@ Es können Personen angelegt werden, denen Konten zugeordnet werden sollen. Somi
 # Links zu den dazugehörigen Seiten:
 
 * [Konto](https://github.com/dobecker1/FinanzPlaner/wiki/Konto) Beschreibung der Konto-Datenstruktur
+* [Person](https://github.com/dobecker1/FinanzPlaner/wiki/Person) Beschreibung der Person-Datenstruktur 
