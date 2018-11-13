@@ -1,0 +1,1 @@
+Im Folgenden wird die Datenbankstruktur und die dazugehörigen Tabellen beschrieben.
