@@ -6,3 +6,4 @@ Ein Konto soll folgende Attribute besitzen:
 * Kontonummer
 * Name
 * Bezeichnung
+* Nebenkonto
