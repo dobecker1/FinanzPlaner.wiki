@@ -10,3 +10,4 @@ Beim Buchen werden zwei Konten ausgewählt, eines auf der Soll- und eines auf de
 
 * [Konto](https://github.com/dobecker1/FinanzPlaner/wiki/Konto) Beschreibung der Konto-Datenstruktur
 * [Person](https://github.com/dobecker1/FinanzPlaner/wiki/Person) Beschreibung der Person-Datenstruktur 
+* [Buchungssatz](https://github.com/dobecker1/FinanzPlaner/wiki/Buchungssatz) Beschreibung der Buchungssatz-Datenstruktur
