@@ -4,12 +4,18 @@ Die Tabellen Konto und Person werden wie in [Konto](https://github.com/dobecker1
 Darüber hinaus gibt es eine Tabelle zum Verbinden der beiden Tabellen: Konto_Zusatz. Diese enthält eine ID des Kontos und eine ID der zugehörigen Person. 
 TODO: Weiterhin könnte eine Spalte Kategorie hinzugefügt werden, um die Konten in Gruppen wie Auto, Einkommen, Freizeit oder Haushalt zu unterteilen.
 
-# Konto_Zusatz:
+# Konto_Person:
 
 * ID (primary)
 * Konto ID  
 * Person ID
-* Kategorie ?
+
+
+# Konto_Kategorie:
+
+* ID (primary)
+* Konto ID
+* Kategorie ID
 
 # Buchungssatz:
 
