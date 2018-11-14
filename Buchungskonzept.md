@@ -24,6 +24,13 @@ Folgende Attribute werden für den Personen-Datensatz benötigt:
 * Vorname
 * Nachname
 
+# Kategorie
+
+Folgende Attribute werden für den Kategorie-Datensatz benötigt:
+
+* ID
+* Name
+* Beschreibung
 
 Beim Buchen werden zwei Konten ausgewählt, eines auf der Soll- und eines auf der Habenseite. Die Personenzuordnung erfolgt automatisch anhand der Konten. In einer Kontenverwaltung können Personen den Konten hinzugefügt werden.
 
@@ -42,3 +49,16 @@ Buchungssatz:
 * NB Konto Soll
 * NB Konto Haben
 * Betrag
+
+# Musterbuchungen
+
+Buchungssätze können als Musterbuchungen markiert werden. Diese vereinfachen das Buchen, da die Konten und der Buchungstext bereits ausgefüllt sind. Es muss lediglich das Datum, Belegnummer und der Betrag angepasst werden. Denkbare wäre auch eine Dauerbuchung, die automatisch jeden Monat gebucht würde über einen festzulegenden Zeitraum.
+
+Musterbuchung:
+
+* ID
+* Buchungstext
+* Konto Soll
+* Konto Haben
+* NB Konto Soll
+* NB Konto Haben
