@@ -62,3 +62,24 @@ Folgende Operationen sollen auf die Tabelle angewendet werden:
 # Konto & Konto_Kategorie & Konto_Person
 
 * Alle Konten einer Kategorie einer bestimmten Person selektieren.
+
+# Musterbuchung
+
+* Eine neue Musterbuchung hinzufügen
+* Eine Musterbuchung löschen
+* Eine Musterbuchung aktualisieren
+* Alle Musterbuchungen selektieren
+
+# Musterbuchung_Kategorie
+
+* Einen Datensatz hinzufügen, wenn eine Musterbuchung einer Kategorie hinzugefügt wird
+* Einen Datensatz löschen, wenn keine Kategorie für die Musterbuchung mehr benötigt wird
+* Einen Datensatz aktualisieren, wenn sich die Kategorie der Musterbuchung ändert
+
+# Kategorie & Musterbuchung_Kategorie
+
+* Die Kategorie einer Musterbuchung selektieren
+
+# Musterbuchung & Musterbuchung_Kategorie
+
+* Alle Musterbuchungen einer Kategorie selektieren
