@@ -29,5 +29,13 @@ TODO: Weiterhin könnte eine Spalte Kategorie hinzugefügt werden, um die Konten
 * NB Konto Haben ID
 * Betrag
 
+# Musterbuchung:
+
+* ID (primary)
+* Buchungstext
+* Konto Soll ID
+* Konto Haben ID
+* NB Konto Soll ID
+* NB Konto Haben ID
 
 
