@@ -1,4 +1,5 @@
-Auf dieser Seite wird die Zugriffsschicht auf die einzelnen Tabellen beschrieben:
+Auf dieser Seite wird die Zugriffsschicht auf die einzelnen Tabellen beschrieben.
+Bei Zugriffe, die mehr als eine Tabelle betreffen, wird die Operation in den Service eingebaut, bei dem es am sinnvollsten ist.
 
 # Konto
 
