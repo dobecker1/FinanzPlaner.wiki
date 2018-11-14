@@ -24,4 +24,5 @@ Folgende Operationen sollen auf die Tabelle angewendet werden:
 
 Folgende Operationen sollen auf die Tabelle angewendet werden:
 
-* 
+* Einen neuen Datensatz einfügen, wenn einem Konto eine Person oder eine Kategorie hinzugefügt wird
+* Einen Datensatz aus der Tabelle löschen
