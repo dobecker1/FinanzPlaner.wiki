@@ -49,6 +49,7 @@ Buchungssatz:
 * NB Konto Soll
 * NB Konto Haben
 * Betrag
+* Belegverweis
 
 # Musterbuchungen
 
