@@ -84,3 +84,10 @@ Folgende Operationen sollen auf die Tabelle angewendet werden:
 # Musterbuchung & Musterbuchung_Kategorie
 
 * Alle Musterbuchungen einer Kategorie selektieren
+
+# Buchungssatz
+
+* Einen Buchungssatz hinzufügen
+* Einen Buchungssatz löschen
+* Einen Buchungssatz aktualisieren
+* Buchungssätze anhand der Kontonummer selektieren in Abhängigkeit von (Soll, Haben, NB Soll, NB Haben)
