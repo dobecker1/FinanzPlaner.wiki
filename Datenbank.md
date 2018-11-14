@@ -28,6 +28,7 @@ TODO: Weiterhin könnte eine Spalte Kategorie hinzugefügt werden, um die Konten
 * NB Konto Soll ID
 * NB Konto Haben ID
 * Betrag
+* Belegverweis ? Pfad zu der PDF des Kontoauszugs
 
 # Musterbuchung:
 
