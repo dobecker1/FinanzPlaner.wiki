@@ -9,6 +9,7 @@ Folgende Operationen sollen auf die Tabelle angewendet werden:
 * Ein Konto in der Tabelle aktualisieren
 * Ein Konto-Datensatz über die ID abrufen
 * Ein Konto-Datensatz über die Kontonummer abrufen
+* Alle Konten selektieren
 
 
 # Person
@@ -19,10 +20,45 @@ Folgende Operationen sollen auf die Tabelle angewendet werden:
 * Eine Person aus der Tabelle löschen
 * Eine Person in der Tabelle aktualisieren
 * Ein Personen-Datensatz über die ID abrufen
+* Alle Personen selektieren
 
-# Konto_Zusatz
+# Konto_Person
 
 Folgende Operationen sollen auf die Tabelle angewendet werden:
 
-* Einen neuen Datensatz einfügen, wenn einem Konto eine Person oder eine Kategorie hinzugefügt wird
-* Einen Datensatz aus der Tabelle löschen
+* Einen neuen Datensatz einfügen, wenn einem Konto eine Person zugeordnet wird
+* Einen Datensatz aus der Tabelle löschen, wenn keine Person dem Konto mehr zugeordnet wird
+* Einen Datensatz in der Tabelle aktualisieren, wenn das Konto einer anderen Person zugeordnet wird
+
+# Konto & Konto_Person
+
+* Alle Konten einer Person selektieren
+
+# Person & Konto_Person
+
+* Person zu einem bestimmten Konto zurückgeben
+
+# Kategorie
+
+* Eine neue Kategorie zur Tabelle hinzufügen
+* Eine Kategorie aus der Tabelle löschen
+* Eine Kategorie in der Tabelle aktualisieren
+* Alle Kategorien zurückgeben
+
+# Konto_Kategorie
+
+* Einen neuen Datensatz hinzufügen, wenn einem Konto eine Kategorie zugeordnet wird
+* Einen Datensatz löschen, wenn die Kategorie eines Kontos entfernt wird.
+* Einen Datensatz aktualisieren, wenn die Kategorie eines Kontos sich ändert.
+
+# Konto & Konto_Kategorie
+
+* Alle Konten einer Kategorie selektieren
+
+# Kategorie & Konto_Kategorie
+
+* Die Kategorie eines Kontos selektieren
+
+# Konto & Konto_Kategorie & Konto_Person
+
+* Alle Konten einer Kategorie einer bestimmten Person selektieren.
