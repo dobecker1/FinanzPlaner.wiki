@@ -1,0 +1,11 @@
+| Kurzbeschreibung: | Der Anwender kann Buchungssätze anlegen                                                                                                           |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Priorität:        | 1    
+| ID                | 101                                                                                                                                                                       |
+| Anmerkung:        | Details wie Kontonummer Datum etc. können im Formular enthalten bleiben um das Buchen mehrerer Buchungssätze zu ermöglichen.                                                                                                                                                                              |
+| Offene Punkte:    |                                                                                                                                                                              |
+| Vorbedingung:     | Der Anwender ist Eingeloggt                                                                                                                               |
+| Auslöser:         | Der Anwender klickt auf Buchungssätze anlegen.                                     |
+| Nachbedingung:    | Die Liste der Ausstellungen wurde aktualisiert                                                                                                                                                                             |
+| Normalablauf:     |  - Dem Anwender wird ein Formular angezeigt, welches die Felder eines Buchungssatzes beinhaltet. Nach Ausfüllen des Formulars kann mit einem Klick auf Speichern der Buchungssatz angelegt werden. |
+| Alternativablauf: |  Der Benutzer bricht den Editier/Anlegen-Dialog ab indem er auf den Abbrechen-Button klickt.                                                                                       |
